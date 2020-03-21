@@ -55,4 +55,6 @@ Both arms should swing freely. Rotate them 360 degrees to check for clearance is
 3. Route the wires to the base, leaving enough slack for the arm to swing fully around.
 4. Connect the ODrive controller to the motor and encoder.
 
-Here's a video of our [Acrobot swinging without power](https://github.com/RoboticExplorationLab/Acrobot/blob/master/images_for_documentation/UnpoweredTest.MOV).
+*Here's a video* of our [Acrobot swinging without power](https://github.com/RoboticExplorationLab/Acrobot/blob/master/images_for_documentation/UnpoweredTest.MOV).
+
+## Next Page: [Acrobot Software](https://github.com/RoboticExplorationLab/Acrobot/wiki/Acrobot-Software)
