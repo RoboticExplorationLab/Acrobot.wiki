@@ -1,0 +1,1 @@
+This is a placeholder for the completion of the project, which requires linking the ODrive controller with TrajectoryOptimization software. Unfortunately, this step has been delayed by COVID-19.
