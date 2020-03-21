@@ -47,6 +47,8 @@ The arm should swing freely. There should be very little friction on the shaft.
 # Mechanical Test
 Both arms should swing freely. Rotate them 360 degrees to check for clearance issues.
 
+Here's a video of our [Acrobot swinging without power](https://github.com/RoboticExplorationLab/Acrobot/blob/master/images_for_documentation/UnpoweredTest.MOV).
+
 <img src="https://github.com/RoboticExplorationLab/Acrobot/blob/master/images_for_documentation/acrobot_complete_4.png" alt text="Completed mechanical assembly CAD" width="1000">
 
 # Electrical Assembly
@@ -54,7 +56,5 @@ Both arms should swing freely. Rotate them 360 degrees to check for clearance is
 2. Assemble the ODrive encoder, which comes with a sufficiently long cable.
 3. Route the wires to the base, leaving enough slack for the arm to swing fully around.
 4. Connect the ODrive controller to the motor and encoder.
-
-*Here's a video* of our [Acrobot swinging without power](https://github.com/RoboticExplorationLab/Acrobot/blob/master/images_for_documentation/UnpoweredTest.MOV).
 
 ## Next Page: [Acrobot Software](https://github.com/RoboticExplorationLab/Acrobot/wiki/Acrobot-Software)
